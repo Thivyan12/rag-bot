@@ -86,26 +86,38 @@ async def handle_portfolio_rag_chat(request: QueryRequest):
             n_results=5
         )
         
-        # Unpack Chroma metadata safely
+        # Unpack Chroma documents and metadata safely
         retrieved_metadatas = chroma_results.get("metadatas", [[]])[0] or []
+        retrieved_documents = chroma_results.get("documents", [[]])[0] or []
         print(f"[CHROMADB LOG] Fetched {len(retrieved_metadatas)} matching raw items.")
         
-        # Format rich metadata items into FlashRank structure
+        # Format candidate passages for FlashRank using tag, technologies, and content
         if len(retrieved_metadatas) > 0:
             passages = []
+            llm_contexts = []
             for idx, meta in enumerate(retrieved_metadatas):
-                rich_text_payload = f"Public Metadata: {meta.get('public_metadata', '{}')}\nContent: {meta.get('content', '')}"
+                doc_text = retrieved_documents[idx] if idx < len(retrieved_documents) else ""
+                rerank_parts = []
+                for section in doc_text.split("\n\n"):
+                    stripped = section.strip()
+                    if stripped.startswith("Tags:") or stripped.startswith("Technologies:"):
+                        rerank_parts.append(stripped)
+                rerank_parts.append(f"Content: {meta.get('content', '')}")
+
                 passages.append({
-                    "id": idx, 
-                    "text": rich_text_payload
+                    "id": idx,
+                    "text": "\n".join(rerank_parts)
                 })
+                llm_contexts.append(
+                    f"Public Metadata: {meta.get('public_metadata', '{}')}\nContent: {meta.get('content', '')}"
+                )
             
-            print(f"[RERANKER LOG] Sending rich text strings to FlashRank...")
+            print("[RERANKER LOG] Sending tag, technologies, and content to FlashRank...")
             rerank_request = RerankRequest(query=standalone_query, passages=passages)
             rerank_results = ranker.rerank(rerank_request)
             
             top_3_passages = rerank_results[:3]
-            context_text = "\n\n---\n\n".join([item["text"] for item in top_3_passages])
+            context_text = "\n\n---\n\n".join([llm_contexts[item["id"]] for item in top_3_passages])
             print(f"[RERANKER LOG] Rerank complete. Retained top {len(top_3_passages)} records.")
         else:
             context_text = "No records found."
