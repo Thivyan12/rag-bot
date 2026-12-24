@@ -1,0 +1,30 @@
+{
+    "retrieval-metadata":{
+      "id": "proj_03",
+      "category": "project",
+      "tag": "Web Project, Frontend, Static Web Application",
+      "title": "Music Hub",
+      "technologies": "HTML5, CSS, Bootstrap"
+    },
+
+    
+    "public-metadata": {
+      "github": "https://github.com/Thivyan12/Music-Hub-Project",
+    "frameworks": "BootStrap",
+    "technologies": "HTML5, CSS, Bootstrap"
+    },
+    
+    "summary": "this document contains details about Music Hub Project. it is a Web based project, includes only frontend. user can listen to music also contains detailed description of song. user can choose their favourite artist to get song playlist",
+    "content": "this project name is Music Hub. it is web based project. it consists only of full working frontend it doesn't requires backend. most details stored in frontend. using this application user can listen to the music that listed. this application contains playlist of top indian singers. user can select their favourite singer. after getting selected, a list of playlist will get appear with song description. by clicking on particular song, a video song will get played and also it consists of detailed description of song that includes singer name, actors name, movie name etc.. the web application is theme is black color also have neat UI."
+
+
+  }
+    
+
+
+   
+
+    
+
+
+    

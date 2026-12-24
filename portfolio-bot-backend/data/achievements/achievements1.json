@@ -1,0 +1,21 @@
+
+  {
+    "retrieval-metadata": {
+      "id": "achieve_01",
+      "category": "achievement",
+      "tag": "Buildathon, Hackathon",
+      "title": "top 25th place in national ai buildathon",
+      "technologies": "Machine Learning, Python, RestAPI, AWS"
+    },
+    
+    "public-metadata": {
+      "certificateUrl": "https://drive.google.com/file/d/1oxTl86T4XJdM0BNejSE-3WrSFQJ_oF4-/view?usp=sharing",
+      "githubUrl": "https://github.com/Thivyan12/human_ai_detection",
+      "teamMembers": "Hareezvijey, Sanjay Deva, Mounesh",
+      "technology": "Machine Learning, Python, RestAPI, AWS"
+    },
+    
+    "summary": "this document contains detailed description about my participation in National India AI Impact 2026 Buildathon. it is AI based buildathon. built solution for given problem and hold top 25th place among 38,000+ participants.",
+
+    "content": "participated in india ai impact 2026 national level buildathon, conducted by hcl and guvi. the competition is about a problem statement will be given participants should built a solution for given problem statement. our team built a robust solution for problem statement (ai vs human voice detection). total team participated 38,000+ in first round. got selected in round 1 among top 200 teams and participate in final. used random forest to detect ai and human voice. trained and built random forest ml model. generated own human and ai voice dataset from different sources. the problem itself mentioned that, the solution should exist across five languages (tamil, hindi, malayalam, english, telugu) and also mentioned that not to use apis to give solution. the final round is conducted at delhi, india in bharat mandapam feb 17 as a part of india ai impact. so to participate in final round, we travelled to delhi, india. the solution is developed and deployed in aws."
+  }

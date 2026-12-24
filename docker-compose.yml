@@ -1,0 +1,24 @@
+services:
+  frontend:
+    build:
+      context: ./portfolio-bot-frontend
+      dockerfile: Dockerfile
+    image: portfolio-bot-frontend:latest
+    container_name: rag-bot-frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: ./portfolio-bot-backend
+      dockerfile: Dockerfile
+    image: portfolio-bot-backend:latest
+    container_name: rag-bot-backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./portfolio-bot-backend/.env
+    restart: unless-stopped

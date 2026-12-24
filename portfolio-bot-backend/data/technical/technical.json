@@ -1,0 +1,21 @@
+{
+"retrieval-metadata": {
+    "id": "technical_01",
+    "category": "technical",
+    "title": "skills",
+    "tag": "Technical Knowledge, Technical Skills, Skills, Industry Ready, Programming Knowledge, Web Knowledge, Software Knowledge, Technology"
+},
+
+"public-metadata": {
+    "programming-language": "c, c++, java, python, react, javascript, html, css",
+    "framework": "express, node, fastapi, langchain",
+    "database": "sqlite, postgresql, mongodb",
+    "tools": "figma, grammarly, chatgpt, gemini, claude, open code, replit, base44, git",
+    "cloud-platforms": "aws, google-colab",
+    "platforms": "netlify, vercel, neon, vs-code, jypternotebook, github, hugging-face"
+},
+
+"summary": "this document contains detailed description about my skills. it consists of my skill set details, in which skill i am proficient, what are all skills i have and it showcase my technical knowledge & ability.",
+"content": "used all mentioned skills in freelance and in all personal projects. have proficiency in fullstack projects. able to work with open source technology. can write most of logics in javascript and can develop complex frontend part. able to create http server using express framework and can develop complex apis. know to create ai agents using langchain. have more experience in sqlite than mongodb. know to use llm models from hugging face and ollama platform. for project development i use vs code. know to tune llm's. solves dsa problems using python. hosted applications, performed security operations in aws. know to use ec2, lambda functions, rds, s3, vpc, bedrock, cloudwatch, route table, iam. use netlify to host frontend part. use neon to host online database."
+
+}

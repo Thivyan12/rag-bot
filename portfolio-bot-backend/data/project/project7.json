@@ -1,0 +1,29 @@
+{
+    "retrieval-metadata":{
+      "id": "proj_07",
+      "category": "project",
+      "tag": "Web Project, Frontend, Web Application, Backend, FullStack, Database",
+      "title": "Jobby App",
+      "technologies": "React.js, JavaScript, Node.js, Express.js, MySql, Authentication, JWT Authentication"
+    },
+
+    "public-metadata": {
+      "github": "https://github.com/Thivyan12/jobby_app",
+      "frameworks": "Express.js",
+      "technologies": "React.js, JavaScript, Node.js, Express.js, MySql, Authentication, JWT Authentication"
+    },
+    
+    "summary": "this document consists detail about Jobby App. it is a fullstack project. it helps to search for jobs using filters and specify the detailed description about jobs & company.",
+    "content": "this project name is Jobby App. it is job searching platform. users can search their respective jobs using search box or filters. it includes full-time job, internships, part-time job, freelancing. it requires to register profile. it consists of authentication process before login. it is JWT Authentication. after that, user is allowed to search for job. after clicking on specific job opening, user can view the complete detailed description about job with company website. it also shows relative jobs. the company details are stored in MySql database. Frontend is developed using React.js and Backend is developed using Express.js, Node.js"
+
+  
+}
+    
+
+
+   
+
+    
+
+
+    

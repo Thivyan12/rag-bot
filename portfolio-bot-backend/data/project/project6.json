@@ -1,0 +1,30 @@
+{
+    "retrieval-metadata":{
+      "id": "proj_06",
+      "category": "project",
+      "tag": "Web Project, Backend, Cloud, Machine Learning, Buildathon, Hackathon",
+      "title": "AI vs Human Voice Detection",
+      "technologies": "Python, RestAPI, AWS, Machine Learning"
+    },
+
+    "public-metadata": {
+      "certificateUrl": "https://drive.google.com/file/d/1oxTl86T4XJdM0BNejSE-3WrSFQJ_oF4-/view?usp=sharing",
+      "githubUrl": "https://github.com/Thivyan12/human_ai_detection",
+      "teamMembers": "Hareezvijey, Sanjay Deva, Mounesh",
+      "technologies": "Python, RestAPI, AWS, Machine Learning"
+    },
+    
+    "summary": "this document consists details about AI vs Human Voice Detection. it is ML based project, it focuses on detecting AI and Human voices across 5 different languages. it process chunk by chunk to detect the voice. it is hosted on Cloud Platform.",
+    "content": "this project name is AI vs Human Voice Detection. this project focuses on reducing spam using AI. this ML system precisely labels the voice as AI or Human. it take waveform as input and process required no of chunks to detect the voice. it retrieves 5 different features from one chunk to label the voice. then using weighted aggregation  algorithm, it calculates the final score to detect the voice as AI or Human. used Random Forest for extracting features, we trained Random Forest with AI voice and Human voice. total datasets is over 1500. all voices are restricted from 4 sec to 7 sec. this system can detects voices over 5 languages (Tamil, Hindi, Telugu, Malayalam, English)."
+
+  
+}
+    
+
+
+   
+
+    
+
+
+    

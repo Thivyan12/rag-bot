@@ -1,0 +1,23 @@
+{
+  
+    "retrieval-metadata": {
+      "id": "achieve_02",
+      "title": "nan mudalvan hackathon",
+      "category": "achievement",
+      "tag": "Hackathon, Frontend",
+      "technologies": "React.js, Javascript, HTML, CSS, Chatbot, AI, API, OpenAI"
+    },
+
+    "public-metadata": {
+      "certificateUrl": "https://example.com",
+      "githubUrl": "https://github.com",
+      "teamMembers": "Sanjay Deva, Santhosh Dharma, Stephen Raj",
+      "technologies": "React.js, Javascript, HTML, CSS, Chatbot, AI, API, OpenAI"
+    },
+    
+
+    "summary": "this document contains detailed description about my participation in State level Hackathon. it is frontend based hackathon. built robust frontend systems, integrated apis. hold top 6th postion among 10,000+ participants.",
+    "content": "this hackathon is organized by tamilnadu state government in 2025. it is conducted under nan mudalvan 2025 scheme. we participated in frontend technologies category. it consists of 2 rounds with over 10,000+ participants. we got selected among 10,000+ teams in first round and get into final round.  we built ai resume builder, where it has features of dynamic heading, sub-heading injection in resume templates. the heading and sub-heading are selected dynamically based on domain the user select. this application generate 4 types of resume templates. we also integrate chatbot to know the ats score. user can upload the job opening description and their resume to know the ats score. the chatbot can also refine the sentences to be used in resume. developed  frontend using react.js, javascript, html and css. used openai apis to generate response for the query given to chatbot."
+
+  
+}

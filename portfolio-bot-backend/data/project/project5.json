@@ -1,0 +1,31 @@
+{
+    "retrieval-metadata":{
+      "id": "proj_05",
+      "category": "project",
+      "tag": "Web Project, Frontend, Responsive Web Application, Backend, AI, Chatbot, LLM, MCP Server",
+      "title": "Personal Chatbot",
+      "technologies": "Python, FastAPI, MCP Server, Ollama, React"
+    },
+
+    
+    "public-metadata": {
+      "github": "https://github.com/Rammeyyapp/AI-Personal-Assistant-Chatbot",
+    "frameworks": "FastAPI, MCP SDK",
+    "tools": "Ollama, VS Code",
+    "technologies": "Python, FastAPI, MCP Server, Ollama, React"
+    },
+    
+    "summary": "this document contains details about Personal Chatbot. it is AI based project. used LLM's for tool calling and for answering general queries. built MCP server to handle tool call. this chatbot can handle general queries and initiate application to application interactions",
+    "content": "this project name is Porter (Personal Chatbot). this chabot can answer for general queries and do application to application interaction. we use LLM to detect intent of user at first level. then based on user intent the llm will decide what to do. we developed MCP server from scratch using MCP SDK, it will handles the application to application interactions. this server will consists of tools, which will be callable by llm to perform operations. as of now, the chatbot have 5 features, it can answer for general queries, can send email, can post content on linkedin, can analyze train tickets and give weather information. the frontend have dark and light theme. the backend is built using FastAPI. used two ollama models, one for general queries and another one for handling tool call."
+
+  
+}
+    
+
+
+   
+
+    
+
+
+    

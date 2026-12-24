@@ -1,0 +1,25 @@
+{
+    "retrieval-metadata":{
+      "id": "proj_02",
+      "category": "project",
+      "tag": "Console Based Project, Java Project, Management System",
+      "title": "Student Management System",
+      "technologies": "Java, JavaFx"
+    },
+
+    "public-metadata": {
+      "github": "https://github.com/Thivyan12/student_management_system",
+    "technologies": "Java, JavaFx",
+    "framework": "JavaFx"
+    },
+    
+    "summary": "this document contains details about Student Management System. it is Java based and console based project also built clean UI using JavaFx framework. this document explains how the student management system works and tells how it helps faculties to get details from student.",
+    "content": "the project name is Student Management System. it is developed using Java and JavaFX. the UI is developed using JavaFX, it have various fields to collect information about student. after entering all details, the all information will get displayed in console, if the data to need change, enter following displayed keywords below. each keyword helps to edit respective fields. after confirming that all information given are right, the final data will automatically get saves on file with the student name in text format. the whole application logic is written using Java. it reduces the faculties work by saving to file automatically also with correct file name. the developed UI gives good user experience to use it."
+
+  }
+
+    
+
+
+   
+
