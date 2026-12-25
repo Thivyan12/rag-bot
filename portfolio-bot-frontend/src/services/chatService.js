@@ -1,5 +1,4 @@
-const API_URL =
-  import.meta.env.VITE_API_URL || "http://127.0.0.1:8000/api/chat";
+const API_URL = import.meta.env.VITE_API_URL;
 
 /**
  * Sends the user's question along with the persistent session ID to the FastAPI backend.
