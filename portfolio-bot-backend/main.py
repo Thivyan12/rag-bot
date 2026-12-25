@@ -19,8 +19,10 @@ app = FastAPI(title="Thivyan's RAG Portfolio Engine")
 # Configure CORS for your React/Vercel frontend
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # Adjust this to your explicit production URL on Vercel later
-    allow_credentials=True,
+    allow_origins=[    
+    "https://personal-rag-bot.vercel.app"    
+    ],
+    allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
 )
