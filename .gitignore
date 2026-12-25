@@ -14,8 +14,7 @@ node_modules/
 dist/
 build/
 
-# ChromaDB
-**/chroma_db/
+
 data/
 
 # Logs
